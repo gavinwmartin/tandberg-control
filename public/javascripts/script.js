@@ -12,6 +12,6 @@ async function preset(method) {
 function run(method) {
   preset(method)
   .then((data) => {
-    console.log(data); // JSON data parsed by `data.json()` call
+    document.getElementById('current').innerText = data.current
   });
 }
