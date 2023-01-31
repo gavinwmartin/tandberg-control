@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit&display=swap');
+
+:root{
+  --col-1: #000000;
+  --col-2: #FFFFFF;
+  --col-3: #F3F3F3;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  width: 100%;
+}
+
+h1 {
+  text-align: center;
+  font-size: 32px;
+}
+
+.preset-cont {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+button {
+  font-family: 'Outfit', sans-serif;
+  color: var(--col-1);
+  background-color: var(--col-2);
+  border: 1px solid var(--col-1);
+  border-radius: 5px;
+  padding: 10px 0px;
+  width: 250px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+button:hover {
+  background-color: var(--col-3);
+  transition: all 0.2s;
+}
+
+p {
+  font-size: 20px;
+}
