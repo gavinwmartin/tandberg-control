@@ -5,10 +5,14 @@ var router = express.Router();
 router.get('/', function(req, res, next) {
   res.render('index', { 
     title: 'Camera Control',
-    preset1: 'Whole Room',
-    preset2: 'Reading',
-    preset3: 'Preaching B/C',
-    preset4: 'Preaching C/D',
+    preset1label: 'Whole Room',
+    preset1cmd: "wholeroom",
+    preset2label: 'Reading',
+    preset2cmd: "reading",
+    preset3label: 'Preaching B/C',
+    preset3cmd: "preachingbc",
+    preset4label: 'Preaching C/D',
+    preset4cmd: "preachingcd",
     current: 'Not Set'
   });
 });

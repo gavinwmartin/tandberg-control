@@ -7,10 +7,10 @@
   <body>
     <h1><%= title %></h1>
     <div class="preset-cont">
-      <button onclick="run('wholeroom')"><%= preset1 %></button>
-      <button onclick="run('reading')"><%= preset2 %></button>
-      <button onclick="run('preaching-bc')"><%= preset3 %></button>
-      <button onclick="run('preaching-cd')"><%= preset4 %></button>
+      <button onclick="run('<%= preset1cmd %>', '<%= preset1label %>')"><%= preset1label %></button>
+      <button onclick="run('<%= preset2cmd %>', '<%= preset2label %>')"><%= preset2label %></button>
+      <button onclick="run('<%= preset3cmd %>', '<%= preset3label %>')"><%= preset3label %></button>
+      <button onclick="run('<%= preset4cmd %>', '<%= preset4label %>')"><%= preset4label %></button>
       <p>Current Setting: <span id="current"><%= current %></span></p>
     </div>
     <script src="/javascripts/script.js"></script>
