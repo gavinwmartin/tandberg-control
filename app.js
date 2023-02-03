@@ -5,10 +5,14 @@ var cookieParser = require('cookie-parser');
 var bodyParser = require('body-parser')
 var logger = require('morgan');
 
+var checkUser = require('./routes/request')
+
 var indexRouter = require('./routes/index');
 var presetRouter = require('./routes/preset');
 
 var app = express();
+
+app.all('*', checkUser.checkIp);
 
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
