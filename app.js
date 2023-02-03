@@ -12,7 +12,7 @@ var presetRouter = require('./routes/preset');
 
 var app = express();
 
-// app.all('*', checkUser.checkIp);
+app.all('*', checkUser.checkIp);
 
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
