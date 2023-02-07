@@ -51,6 +51,7 @@ h4 {
 
 p {
   font-size: 24px;
+  margin: 0px;
 }
 
 .controlCont {
@@ -108,4 +109,27 @@ p {
 .icon {
   font-size: 3rem;
   color: var(--main);
+}
+
+.navBar {
+  margin-top: 12px;
+  display: flex;
+  gap: 10px;
+}
+
+.navBtn {
+  font-family: 'Outfit', sans-serif;
+  color: var(--col-1);
+  background-color: var(--col-2);
+  border: 1px solid var(--col-1);
+  border-radius: 5px;
+  padding: 6px 14px;
+  cursor: pointer;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.navBtn:hover {
+  background-color: var(--col-3);
+  transition: all 0.2s;
 }

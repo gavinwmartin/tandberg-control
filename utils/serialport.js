@@ -1,4 +1,3 @@
-
 var SerialPort = require('serialport').SerialPort
 
 /* Open serial port using serialport */
