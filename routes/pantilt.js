@@ -3,12 +3,12 @@ var router = express.Router();
 var SerialPort = require('serialport').SerialPort
 
 /* Open serial port using serialport */
-var port = process.env.SERIAL_PORT
-var serialPort = new SerialPort(port, {
-  baudRate: 9600,
-  dataBits: 8,
-  parity: false
-})
+// var port = process.env.SERIAL_PORT
+// var serialPort = new SerialPort(port, {
+//   baudRate: 9600,
+//   dataBits: 8,
+//   parity: false
+// })
 
 /* POST from client */
 router.post('/', function(req, res) {
