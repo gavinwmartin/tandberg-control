@@ -1,6 +1,7 @@
 var express = require('express');
 var router = express.Router();
 var SerialPort = require('serialport').SerialPort
+var serialPort = require('../utils/serialport').serialPort
 
 /* Open serial port using serialport */
 var port = process.env.SERIAL_PORT
