@@ -1,9 +1,9 @@
 var express = require('express');
 var router = express.Router();
-var SerialPort = require("serialport").SerialPort;
+var SerialPort = require('serialport').SerialPort
 
 /* Open serial port using serialport */
-var port = "COM3"
+var port = process.env.SERIAL_PORT
 var serialPort = new SerialPort({
   path: port, 
   baudRate: 9600,
@@ -12,7 +12,7 @@ var serialPort = new SerialPort({
 })
 
 /* POST from client */
-router.post('/', function(req, res, next) {
+router.post('/', function(req, res) {
   /* Check preset sent */
   var preset = req.body.preset
 

@@ -4,16 +4,17 @@
     <title><%= title %></title>
     <link rel='stylesheet' href='/stylesheets/style.css' />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="/images/favicon.png" />
   </head>
   <body>
     <h1><%= title %></h1>
-    <div class="preset-cont">
-      <button onclick="run('<%= preset1cmd %>', '<%= preset1label %>')"><%= preset1label %></button>
-      <button onclick="run('<%= preset2cmd %>', '<%= preset2label %>')"><%= preset2label %></button>
-      <button onclick="run('<%= preset3cmd %>', '<%= preset3label %>')"><%= preset3label %></button>
-      <button onclick="run('<%= preset4cmd %>', '<%= preset4label %>')"><%= preset4label %></button>
+    <div class="presetCont">
+      <button class="presetBtn" onclick="run('<%= preset1cmd %>', '<%= preset1label %>')"><%= preset1label %></button>
+      <button class="presetBtn" onclick="run('<%= preset2cmd %>', '<%= preset2label %>')"><%= preset2label %></button>
+      <button class="presetBtn" onclick="run('<%= preset3cmd %>', '<%= preset3label %>')"><%= preset3label %></button>
+      <button class="presetBtn" onclick="run('<%= preset4cmd %>', '<%= preset4label %>')"><%= preset4label %></button>
       <p>Current Setting: <span id="current"><%= current %></span></p>
     </div>
-    <script src="/javascripts/script.js"></script>
+    <script src="/javascripts/presetscript.js"></script>
   </body>
 </html>
