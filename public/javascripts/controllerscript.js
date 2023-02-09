@@ -1,9 +1,11 @@
 var startDate = ""
 var endDate = ""
+var speed = ""
 
 /* Function to get start of button click */
 function start() {
   startDate = new Date()
+  speed = document.getElementById('speed').value
 }
 
 /* Funtion to get end of button click for pan/tilt */
@@ -11,8 +13,9 @@ function ptend(direction) {
   endDate = new Date()
   var seconds = (endDate.getTime() - startDate.getTime())/1000
   console.log(seconds)
+  console.log(speed)
   var time = Math.ceil(seconds)
-  pantilt(direction, time)
+  pantilt(direction, time, speed)
   .then((data) => {
     console.log(data)
   });
@@ -24,14 +27,14 @@ function zmend(direction) {
   var seconds = (endDate.getTime() - startDate.getTime())/1000
   console.log(seconds)
   var time = Math.ceil(seconds)
-  zoom(direction, time)
+  zoom(direction, time, speed)
   .then((data) => {
     console.log(data)
   });
 }
 
 /* Send direction and length of button click to server */
-async function pantilt(dir, qty) {
+async function pantilt(dir, qty, spd) {
   const response = await fetch('/pantilt', {
     method: 'POST',
     headers: {
@@ -39,14 +42,15 @@ async function pantilt(dir, qty) {
     },
     body: JSON.stringify({
       direction: dir, 
-      time: qty
+      time: qty,
+      speed: spd
     })
   })
   return response.json()
 }
 
 /* Send direction and length of button click to server */
-async function zoom(dir, qty) {
+async function zoom(dir, qty, spd) {
   const response = await fetch('/zoom', {
     method: 'POST',
     headers: {
@@ -54,7 +58,8 @@ async function zoom(dir, qty) {
     },
     body: JSON.stringify({
       direction: dir, 
-      time: qty
+      time: qty,
+      speed: spd
     })
   })
   return response.json()

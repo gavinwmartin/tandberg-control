@@ -133,3 +133,20 @@ p {
   background-color: var(--col-3);
   transition: all 0.2s;
 }
+
+.speedOpt {
+  font-family: 'Outfit', sans-serif;
+  color: var(--col-1);
+  background-color: var(--col-2);
+  border: 1px solid var(--col-1);
+  border-radius: 5px;
+  padding: 5px 0px;
+  width: 330px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.speedOpt:hover {
+  background-color: var(--col-3);
+  transition: all 0.2s;
+}
