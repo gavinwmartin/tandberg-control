@@ -19,6 +19,8 @@ router.post('/', function(req, res) {
   var hex = zoom[direction].replace(/ /g, "")
   var stop = zoom['stop'].replace(/ /g, "")
 
+  console.log(hex)
+
   serialPort.write(Buffer.from(hex, 'hex'), function(err) {
     if (err) {
       return console.log("Error on write: ", err.message);
@@ -26,14 +28,14 @@ router.post('/', function(req, res) {
     console.log("Message sent successfully");
   })
 
-  setTimeout(() => {
-    serialPort.write(Buffer.from(stop, 'hex'), function(err) {
-      if (err) {
-        return console.log("Error on write: ", err.message);
-      }
-      console.log("Message sent successfully");
-    })
-  }, secs)
+  // setTimeout(() => {
+  //   serialPort.write(Buffer.from(stop, 'hex'), function(err) {
+  //     if (err) {
+  //       return console.log("Error on write: ", err.message);
+  //     }
+  //     console.log("Message sent successfully");
+  //   })
+  // }, secs)
 
   res.json({success: true, dir: zoom[direction]});
 });

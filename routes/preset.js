@@ -1,37 +1,19 @@
 var express = require('express');
 var router = express.Router();
 var serialPort = require('../utils/serialport').serialPort
+var presets = require('./storage/presets.json')
 
 /* POST from client */
 router.post('/', function(req, res) {
   /* Check preset sent */
   var preset = req.body.preset
 
-  /* Sorted hex commands by preset, zoom & ptz location */
-  var serialSorted = {
-    reading: {
-      zoom: "8101044700050904ff",
-      location: "8101060201010001090400000306ff"
-    },
-    wholeroom: {
-      zoom: "8101044700000002ff",
-      location: "810106020101000109010000010fff"
-    },
-    preachingbc: {
-      zoom: "8101044700060b07ff",
-      location: "810106020101000108020000030fff"
-    },
-    preachingcd: {
-      zoom: "8101044700060b08ff",
-      location: "81010602010100010a090000030fff"
-    }
-  }
-
-  var zoom = serialSorted[preset]['zoom']
-  var location = serialSorted[preset]['location']
+  var zoom = presets[preset]['zoom'].replace(/ /g, "")
+  var location = presets[preset]['location'].replace(/ /g, "")
   var current = req.body.name
 
   console.log(Buffer.from(zoom, 'hex'))
+  console.log(Buffer.from(location, 'hex'))
 
   serialPort.write(Buffer.from(zoom, 'hex'), function(err) {
     if (err) {
@@ -46,11 +28,6 @@ router.post('/', function(req, res) {
     }
     console.log("Message sent successfully");
   });
-
-  serialPort.on('data', function (data) {
-    console.log('Data:', data)
-    console.log('Data:', data.toString('hex'))
-  })
 
   res.json({success: true, current: current});
 });

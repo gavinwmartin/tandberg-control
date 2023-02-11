@@ -13,6 +13,7 @@ var presetRouter = require('./routes/preset');
 var controllerRouter = require('./routes/controller');
 var pantiltRouter = require('./routes/pantilt');
 var zoomRouter = require('./routes/zoom');
+var createpresetRouter = require('./routes/createpreset');
 
 var app = express();
 
@@ -34,6 +35,7 @@ app.use('/preset', presetRouter);
 app.use('/controller', controllerRouter);
 app.use('/pantilt', pantiltRouter);
 app.use('/zoom', zoomRouter);
+app.use('/create-preset', createpresetRouter);
 
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {

@@ -1,18 +1,16 @@
 var express = require('express');
 var router = express.Router();
+var presets = require('./storage/presets.json');
 
 /* GET home page. */
 router.get('/', function(req, res, next) {
+  // var preset = JSON.parse(presets)
   res.render('index', { 
     title: 'Camera Control',
-    preset1label: 'Whole Room',
-    preset1cmd: "wholeroom",
-    preset2label: 'Reading',
-    preset2cmd: "reading",
-    preset3label: 'Preaching B/C',
-    preset3cmd: "preachingbc",
-    preset4label: 'Preaching C/D',
-    preset4cmd: "preachingcd",
+    preset1label: presets[1]['name'],
+    preset2label: presets[2]['name'],
+    preset3label: presets[3]['name'],
+    preset4label: presets[4]['name'],
     current: 'Not Set'
   });
 });

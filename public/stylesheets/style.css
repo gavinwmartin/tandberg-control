@@ -127,6 +127,7 @@ p {
   cursor: pointer;
   font-size: 20px;
   text-decoration: none;
+  outline: none;
 }
 
 .navBtn:hover {
@@ -149,4 +150,29 @@ p {
 .speedOpt:hover {
   background-color: var(--col-3);
   transition: all 0.2s;
+}
+
+.presetInp {
+  font-family: 'Outfit', sans-serif;
+  color: var(--col-1);
+  background-color: var(--col-2);
+  border: 1px solid var(--col-1);
+  border-radius: 5px;
+  padding: 5px 2px;
+  width: 330px;
+  outline: none;
+  font-size: 20px;
+}
+
+.presetInp:hover {
+  background-color: var(--col-3);
+  transition: all 0.2s;
+}
+
+form {
+  display: inherit;
+  flex-direction: inherit;
+  align-items: inherit;
+  justify-content: inherit;
+  gap: inherit;
 }

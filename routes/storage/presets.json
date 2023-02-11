@@ -1,0 +1,26 @@
+{
+  "1": {
+    "name": "Reading",
+    "cmdname": "reading",
+    "zoom": "8101044700050904ff",
+    "location": "8101060201010001090400000306ff"
+  },
+  "2": {
+    "name": "Whole Room",
+    "cmdname": "wholeroom",
+    "zoom": "8101044700000002ff",
+    "location": "810106020101000109010000010fff"
+  },
+  "3": {
+    "name": "Preaching B/C",
+    "cmdname": "preachingbc",
+    "zoom": "8101044700060b07ff",
+    "location": "810106020101000108020000030fff"
+  },
+  "4": {
+    "name": "Preaching C/D",
+    "cmdname": "preachingcd",
+    "zoom": "8101044700060b08ff",
+    "location": "81010602010100010a090000030fff"
+  }
+}

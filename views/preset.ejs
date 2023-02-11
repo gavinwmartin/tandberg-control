@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="/images/favicon.png" />
+  </head>
+  <body>
+    <h1><%= title %></h1>
+    <div class="controlCont">
+      <form action="create-preset" method="post">
+        <input value="<%= zoomloc %>" name="zoom"/>
+        <input value="<%= pantiltloc %>" name="pantilt"/>
+        <p>Select preset to set:</p>
+        <select name="preset" class="speedOpt">
+          <option value="1">Preset 1</option>
+          <option value="2">Preset 2</option>
+          <option value="3">Preset 3</option>
+          <option value="4">Preset 4</option>
+        </select>
+        <p>Enter name for preset:</p>
+        <input class="presetInp" name="name"/>
+        <input type="submit" class="navBtn" />
+      </form>
+    </div>
+  </body>
+</html>

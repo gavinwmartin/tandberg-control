@@ -11,20 +11,20 @@
     <div class="controlCont">
       <h4>Pan / Tilt</h4>
       <div class="pantiltCont">
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('upLeft')"><i class="bi-arrow-up-left icon" ></i></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('up')"><i class="bi-arrow-up icon" ></i></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('upRight')"><i class="bi-arrow-up-right icon" ></i></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('left')"><i class="bi-arrow-left icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('upLeft')" onpointerup="ptend()"><i class="bi-arrow-up-left icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('up')" onpointerup="ptend()"><i class="bi-arrow-up icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('upRight')" onpointerup="ptend()"><i class="bi-arrow-up-right icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('left')" onpointerup="ptend()"><i class="bi-arrow-left icon" ></i></div>
         <div></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('right')"><i class="bi-arrow-right icon" ></i></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('downLeft')"><i class="bi-arrow-down-left icon" ></i></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('down')"><i class="bi-arrow-down icon" ></i></div>
-        <div class="pantiltCell" onpointerdown="start()" onpointerup="ptend('downRight')"><i class="bi-arrow-down-right icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('right')" onpointerup="ptend()"><i class="bi-arrow-right icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('downLeft')" onpointerup="ptend()"><i class="bi-arrow-down-left icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('down')" onpointerup="ptend()"><i class="bi-arrow-down icon" ></i></div>
+        <div class="pantiltCell" onpointerdown="ptstart('downRight')" onpointerup="ptend()"><i class="bi-arrow-down-right icon" ></i></div>
       </div>
       <h4>Zoom</h4>
       <div class="zoomCont">
-        <div class="zoomCell" onpointerdown="start()" onpointerup="zmend('in')"><i class="bi-plus-lg icon" ></i></div>
-        <div class="zoomCell" onpointerdown="start()" onpointerup="zmend('out')"><i class="bi-dash-lg icon" ></i></div>
+        <div class="zoomCell" onpointerdown="zmstart('in')" onpointerup="zmend()"><i class="bi-plus-lg icon" ></i></div>
+        <div class="zoomCell" onpointerdown="zmstart('out')" onpointerup="zmend()"><i class="bi-dash-lg icon" ></i></div>
       </div>
       <select id="speed" class="speedOpt">
         <option value="5">Extra Slow</option>
